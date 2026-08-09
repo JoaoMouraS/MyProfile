@@ -170,7 +170,7 @@ function initNavigation() {
             });
             ticking = true;
         }
-    });
+    }, { passive: true });
 }
 
 function initPageAnimations() {
@@ -439,7 +439,7 @@ function initParallax() {
             window.requestAnimationFrame(() => {
                 const scrolled = window.pageYOffset;
                 const heroSection = document.querySelector('.hero');
-                const heroHeight = heroSection.offsetHeight;
+                const heroHeight = heroSection ? heroSection.offsetHeight : 0;
                 
                 if (scrolled < heroHeight) {
                     const parallaxSpeed = 0.2;
@@ -460,7 +460,7 @@ function initParallax() {
             });
             ticking = true;
         }
-    });
+    }, { passive: true });
 }
 
 function initScrollEffects() {
@@ -637,7 +637,7 @@ function initLanguage() {
         
         { pt: "Automação de Processos e RPA (MRV):", en: "Process Automation and RPA (MRV):" },
         { pt: "Desenvolvi scripts em Python e integrações com SAP S/4HANA.", 
-        en: " Developed Python scripts and integrations with SAP S/4HANA." },
+        en: "Developed Python scripts and integrations with SAP S/4HANA." },
         { pt: "O que melhorou:", en: "What improved:" },
         { pt: "Eliminação de gargalos operacionais, reduzindo drasticamente a perda de tempo e a taxa de erros na esteira de produção.", en: "Elimination of operational bottlenecks, drastically reducing time loss and error rates in the production pipeline." },
         
@@ -662,6 +662,11 @@ function initLanguage() {
         { pt: "Acessar Repositório Atual", en: "Access Current Repository" },
         { pt: "Microsserviços", en: "Microservices" },
 
+
+        { pt: "Perfil profissional", en: "Professional profile" },
+        { pt: "Estudante de Engenharia de Software focado em consolidação na área de backend (Java), com experiência em automação de processos, integração de sistemas corporativos e desenvolvimento full-stack com React, React Native, Spring Boot e Python.", en: "Software Engineering student focused on establishing a career in backend development (Java), with experience in process automation, enterprise system integration, and full-stack development using React, React Native, Spring Boot, and Python." },
+        { pt: "Formação acadêmica", en: "Academic Background" },
+        { pt: "Engenharia de Software — PUC Minas (2023–2027), com base sólida em arquitetura de software, metodologias ágeis e desenvolvimento de soluções digitais para problemas reais.", en: "Software Engineering — PUC Minas (2023–2027), with a solid foundation in software architecture, agile methodologies, and development of digital solutions for real-world problems." },
 
 
 
