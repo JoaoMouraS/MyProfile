@@ -609,9 +609,10 @@ function initLanguage() {
         { pt: "Deixe seu feedback", en: "Leave your feedback" },
         { pt: "Enviar", en: "Submit" },
         { pt: "Idioma", en: "Language" },
-        { pt: " Desenvolvedor Full-Stack", en: " Full-Stack Developer" },
-        { pt: " Desenvolvedor Backend", en: "BackEnd Developer" },
-        { pt: " Padrões de Design", en: "Design Patterns" },
+        { pt: "Desenvolvedor Full-Stack", en: "Full-Stack Developer" },
+        { pt: "Desenvolvedor Backend", en: "BackEnd Developer" },
+
+        { pt: "Padrões de Design", en: "Design Patterns" },
         { pt: "BEM VINDO", en: "WELCOME" },
         { pt: "AO MEU", en: "TO MY" },
         { pt: "AO MEU ", en: "TO MY " },
@@ -621,8 +622,8 @@ function initLanguage() {
         { pt: "Arquitetura de Software", en: "Software Architecture" },
         
         // --- TEXTO HERO ATUALIZADO ---
-        { pt: "Estudante de Engenharia de Software, com foco principal no desenvolvimento em Java. Possuo experiência em desenvolvimento Full-Stack (Spring Boot, React), automação de processos (RPA) e modelagem de dados (SQL). Atualmente, atuo na Agência Experimental da PUC Minas e no CRC - Centro de Recursos Computacionais, além de estar desenvolvendo um projeto dedicado a uma empresa de eventos musicais. Meu objetivo é criar lógicas de negócios complexas, resolver problemas do mundo real e construir soluções web robustas e inovadoras.", 
-          en: "Software Engineering Student and Digital Game Programming Technician, with a primary focus on Java development. I have experience in Full-Stack development (Spring Boot, React), process automation (RPA), and data modeling (SQL). Currently, I work at the PUC Minas Experimental Agency and at CRC, in addition to developing a dedicated project for a music events company. My goal is to create complex business logic, solve real-world problems, and build robust and innovative web solutions." },
+        { pt: "Estudante de Engenharia de Software na PUC Minas e desenvolvedor Full-Stack com foco em desenvolvimento backend, especialmente em Java, Spring Boot, Python e SQL. Possuo experiência profissional nas áreas de suporte de TI, automação de processos, dados, QA e desenvolvimento de software. Meu objetivo é continuar evoluindo como engenheiro de software enquanto desenvolvo soluções robustas, inovadoras e de alto impacto.", 
+          en: "Software Engineering student at PUC Minas and Full-Stack Developer with a strong focus on backend development, particularly Java, Spring Boot, Python, and SQL. I have professional experience across IT support, process automation, data, QA, and software development. My goal is to continue growing as a software engineer while building robust, innovative, and impactful solutions." },
 
         { pt: "Anos de Experiência", en: "Years Experience" },
         { pt: "Recomendações", en: "Recommendations" },
@@ -630,16 +631,22 @@ function initLanguage() {
         { pt: "Baixar Currículo", en: "Download Resume" },
 
         // --- TEXTOS SOBRE MIM ATUALIZADOS ---
-        { pt: "Sou estudante de Engenharia de Software (PUC Minas) e desenvolvedor Full-stack com forte atuação no ecossistema de backend (Java, Spring Boot, Python). Tenho interesse em aprender sobre Desing Sistems, Arquitetura de Software e Desing Patterns, construindo sistemas que vão desde a automação corporativa até plataformas de impacto social.", 
-          en: "I am a Software Engineering student (PUC Minas) and Full-stack developer with a strong focus on the backend ecosystem (Java, Spring Boot, Python). I have a problem-solving mindset and apply agile methodologies (SCRUM), building systems ranging from corporate automation to social impact platforms." },
+        { en: "Software Engineering student at PUC Minas and Full-Stack Developer with a strong focus on backend development, particularly Java, Spring Boot, Python, and SQL.", 
+          pt: "Estudante de Engenharia de Software na PUC Minas e desenvolvedor Full-Stack com forte foco em desenvolvimento backend, especialmente em Java, Spring Boot, Python e SQL." },
+
+        { pt: "Tenho experiência profissional nas áreas de suporte de TI, automação de processos, dados, QA e desenvolvimento de software. Atualmente, trabalho na PUC Minas, integrando as equipes de Suporte Técnico e da Agência Experimental, onde contribuo para a infraestrutura de TI, a configuração de sistemas e projetos baseados em tecnologia.", en: "I have professional experience across IT support, process automation, data, QA, and software development. Currently, I work at PUC Minas in the Technical Support and Experimental Agency teams, contributing to IT infrastructure, system configuration, and technology-driven projects." },
         
-        { pt: "🚀 O que eu construo e os impactos que gero", en: "🚀 What I build and the impacts I generate" },
+        { en: "Previously, at MRV&CO, I worked with process automation and RPA, developing Python solutions to optimize operational processes, reduce bottlenecks, and minimize manual errors. I also contributed to SAP S/4HANA implementation projects through QA activities, validating application transactions and helping ensure system reliability and data integrity.", pt: "Anteriormente, na MRV&CO, trabalhei com automação de processos e RPA, desenvolvendo soluções em Python para otimizar processos operacionais, reduzir gargalos e minimizar erros manuais. Também contribuí para projetos de implementação do SAP S/4HANA por meio de atividades de QA, validando transações da aplicação e auxiliando a garantir a confiabilidade do sistema e a integridade dos dados." },
+        { pt: "Além da minha experiência profissional, tenho desenvolvido projetos full-stack utilizando Spring Boot e React, bem como soluções que envolvem IA, plataformas educacionais e aplicações corporativas. Tenho especial interesse em arquitetura de software, padrões de projeto, system design e na construção de sistemas escaláveis ​​e de fácil manutenção.", 
+        en: "Beyond my professional experience, I have been developing full-stack projects using Spring Boot and React, as well as solutions involving AI, educational platforms, and business applications. I am particularly interested in Software Architecture, Design Patterns, System Design, and building scalable and maintainable systems." },
+        { pt: "Gosto de transformar problemas do mundo real em soluções de software práticas, projetar lógica de negócios, aprender novas tecnologias e colaborar com pessoas de diferentes áreas. Meu objetivo é continuar evoluindo como engenheiro de software enquanto desenvolvo soluções robustas, inovadoras e de grande impacto.", en: "I enjoy turning real-world problems into practical software solutions, designing business logic, learning new technologies, and collaborating with people from different areas. My goal is to continue growing as a software engineer while building robust, innovative, and impactful solutions." },
         
-        { pt: "Automação de Processos e RPA (MRV):", en: "Process Automation and RPA (MRV):" },
-        { pt: "Desenvolvi scripts em Python e integrações com SAP S/4HANA.", 
-        en: "Developed Python scripts and integrations with SAP S/4HANA." },
-        { pt: "O que melhorou:", en: "What improved:" },
-        { pt: "Eliminação de gargalos operacionais, reduzindo drasticamente a perda de tempo e a taxa de erros na esteira de produção.", en: "Elimination of operational bottlenecks, drastically reducing time loss and error rates in the production pipeline." },
+        
+        { pt: "Além do Código", en: "Beyond the Code" },
+
+        { pt: "Jogos e tecnologia sempre foram uma parte fundamental da minha vida. Nas horas vagas, gosto de jogar títulos de simulação na Steam e relaxar assistindo a séries de investigação.", en: "Gaming and technology have always been a core part of my life. In my downtime, I like playing simulation titles on Steam and unwinding by watching investigative series." },
+
+
         
         { pt: "IA e Transformação Digital (AES):", en: "AI and Digital Transformation (AES):" },
         { pt: "Atuei no desenvolvimento de uma IA para suporte técnico na MRV.", en: "Worked on developing an AI for technical support at MRV." },

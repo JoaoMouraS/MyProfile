@@ -925,6 +925,7 @@ body {
     margin-bottom: 2rem;
     line-height: 1.7;
     max-width: 100%;
+    text-align: justify;
 }
 
 .hero-stats {
