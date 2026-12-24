@@ -1,5 +1,11 @@
 {
+  "name": "moura-portfolio",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
   "dependencies": {
-    "firebase": "^12.10.0"
+    "firebase-admin": "^12.7.0"
   }
 }

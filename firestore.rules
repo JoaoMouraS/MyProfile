@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /feedbacks/{id} {
+      // Qualquer visitante pode LER as recomendações.
+      allow read: if true;
+      // Ninguém escreve pelo navegador: só o servidor (/api/feedback, via Firebase Admin)
+      // depois de validar o login do LinkedIn. O Admin SDK ignora estas regras.
+      allow create, update, delete: if false;
+    }
+    match /stats/{id} {
+      // Contador de visitas: leitura pública, escrita só pelo servidor (/api/visit)
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}
